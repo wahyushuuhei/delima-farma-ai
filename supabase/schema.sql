@@ -2,7 +2,10 @@
 -- Delima Farma AI Consultation — Supabase schema (Project B, TERPISAH TOTAL
 -- dari Supabase project POS/Stok Apotek Delima Farma).
 --
--- Jalankan file ini di SQL Editor project Supabase BARU (bukan project POS).
+-- Jalankan file ini di SQL Editor project Supabase BARU (bukan project POS),
+-- LALU jalankan semua file di supabase/migrations/ berurutan. Policy staf di
+-- bawah digantikan oleh migrations/001_staff_role_rls.sql (lihat
+-- docs/SECURITY-RLS.md).
 -- ============================================================================
 
 create extension if not exists pgcrypto;

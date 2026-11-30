@@ -1,0 +1,8 @@
+{
+  "name": "delima-konsultasi-rls-tests",
+  "private": true,
+  "type": "module",
+  "description": "Tes akses lintas role untuk RLS Supabase, dijalankan di Postgres in-process (PGlite). Tidak menyentuh database Supabase mana pun.",
+  "scripts": { "test": "node --test" },
+  "devDependencies": { "@electric-sql/pglite": "0.5.16" }
+}
